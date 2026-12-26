@@ -70,7 +70,7 @@ function handleSendMessage() {
 
 function getAnswer(question) {
             const fetchData = fetch(
-                './netlify/funcionts/chat',
+                '/.netlify/funcionts/chat',
                 {
                     method: 'POST',
                     headers: { "Content-Type": "application/json" },

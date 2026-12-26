@@ -11,11 +11,11 @@ const handler = async (request) => {
     }
 
     try {
-        const API_KEY_OPEN_ROUTER_DEEP_SEEK = process.env.DEEPSEEK_API_KEY
+        const API_KEY_OPEN_ROUTER_DEEP_SEEK = process.env.OPEN_ROUTER_API_KEY
 
         if (!API_KEY_OPEN_ROUTER_DEEP_SEEK) {
             return Response.json(
-                { error: { messagem: 'Chave da API não configurada' }},
+                { error: { message: 'Chave da API não configurada' }},
                 { status: 500 }               
             )
         }
@@ -65,7 +65,7 @@ const handler = async (request) => {
 
     } catch(err) {
         return Response.json(
-            { error: { messagem: 'Erro ao processar requisição' }},
+            { error: { message: 'Erro ao processar requisição' }},
             { status: 500 }
         )
     }
